@@ -9,10 +9,10 @@
 
 ## data model
 
-## settings categories
+### settings categories
 **Word in progress**
 
-## settings
+### settings
 **Word in progress**
 
 ## endpoints
