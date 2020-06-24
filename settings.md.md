@@ -11,9 +11,15 @@
 
 ### settings categories
 **work in progress**
+|name|type|size|desc|
+|--|--|--|--|
+
 
 ### settings
 **work in progress**
+|name|type|size|desc|
+|--|--|--|--|
+
 
 ## seeds
 The `settings categories` table will need to be seeded with some initial values for default categories that can exist. 
