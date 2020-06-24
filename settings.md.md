@@ -18,6 +18,8 @@
 ## endpoints
 
 ### settings categories
+Here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
+
 |CRUD|TYPE|URI|DESCRIPTION|
 |--|--|--|--|
 | _READ_ | **GET** | `api/settings/categories` | read all categories of settings that exist (possibly paginated) |
