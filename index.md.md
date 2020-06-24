@@ -1,4 +1,4 @@
-# home page
+# index
 
 ## desires
 1. a flexible panel-based structure for flexible adding content
