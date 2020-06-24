@@ -8,7 +8,12 @@
 **Work in progress**
 
 ## data model
-**Work in progress**
+
+## settings categories
+**Word in progress**
+
+## settings
+**Word in progress**
 
 ## endpoints
 
