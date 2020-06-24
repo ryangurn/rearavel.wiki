@@ -30,7 +30,10 @@ this project will attempt to follow the [psr-12: extended coding style](https://
 - [ ] a project section for linking other websites/repositories as well as a platform for including new projects within this framework.
 - [ ] a comprehensive set of restful api's that allow for users to easily generate third party scripts.
 
-### requirements definitions
+### requirements definitions for functionality
 - [x] [home](home.md)
 - [ ] [resume](resume.md)
 - [ ] [education](education.md)
+
+### requirements definitions for rest api's
+- [ ] [settings](settings.md)
