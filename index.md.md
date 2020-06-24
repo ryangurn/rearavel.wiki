@@ -28,3 +28,6 @@ this project will attempt to follow the [psr-12: extended coding style](https://
 - [ ] a resume page that has predefined sections for information related to computer science hiring
 - [ ] an education section that allows for the highlighting of academic accolades. 
 - [ ] a project section for linking other websites/repositories as well as a platform for including new projects within this framework.
+
+### requirements definitions
+- [ ] [home.md](home)
