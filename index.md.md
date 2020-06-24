@@ -30,4 +30,6 @@ this project will attempt to follow the [psr-12: extended coding style](https://
 - [ ] a project section for linking other websites/repositories as well as a platform for including new projects within this framework.
 
 ### requirements definitions
-- [ ] [home.md](home)
+- [x] [home](home.md)
+- [ ] [resume](resume.md)
+- [ ] [education](education.md)
