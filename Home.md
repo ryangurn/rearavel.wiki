@@ -31,7 +31,7 @@ this project will attempt to follow the [psr-12: extended coding style](https://
 - [ ] a comprehensive set of restful api's that allow for users to easily generate third party scripts.
 
 ### requirements definitions for functionality
-- [x] [home](home.md)
+- [x] [index](index.md)
 - [ ] [resume](resume.md)
 - [ ] [education](education.md)
 
