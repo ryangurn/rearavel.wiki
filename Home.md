@@ -37,3 +37,4 @@ this project will attempt to follow the [psr-12: extended coding style](https://
 
 ### requirements definitions for rest api's
 - [ ] [settings](settings.md)
+- [ ] [pages](pages.md)
