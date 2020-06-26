@@ -1,7 +1,8 @@
 # pages rest api
 
 ## desires
-**Work in progress**
+1. general page data including title, name, slug and administrative functions to be encapsulated in a simple CRUD api
+2. module control (for panels, cards, etc) using simple CRUD api
 
 ## descriptions
 **Work in progress**
@@ -13,6 +14,10 @@ the type will reference the laravel standard migration types that are built-in, 
 |name|type|size|desc|
 |--|--|--|--|
 
+### pages modules
+|name|type|size|desc|
+|--|--|--|--|
+
 ## seeds
 **Work in progress**
 
@@ -20,6 +25,12 @@ the type will reference the laravel standard migration types that are built-in, 
 **Work in progress**
 
 ### pages
+here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
+
+|crud|type|uri|description|
+|--|--|--|--|
+
+### pages modules
 here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
 
 |crud|type|uri|description|
