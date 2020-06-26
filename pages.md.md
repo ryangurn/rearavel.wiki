@@ -39,8 +39,16 @@ the type will reference the laravel standard migration types that are built-in, 
 here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
 
 |crud|type|uri|description|
-|--|--|--|--|
+these requests will not include information about associated to modules for pages.
 
+|--|--|--|--|
+| _read_ | **get** | `api/pages` |  read all pages that exist (possibly paginated) |
+| _read_ | **get** | `api/pages/{id}` | read information about a specific page |
+| _read_ | **get** | `api/pages/slug/{slugs}` | read information about specific pages |
+| _create_ | **post** | `api/pages | create a page for future use |
+| _update_ | **put** | `api/pages/{id}` | update a page currently stored |
+| _delete_ | **delete** | `api/pages/{id}` | delete a specific page and all associated modules |
+ 
 
 ### pages modules
 here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
