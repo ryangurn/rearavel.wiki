@@ -13,10 +13,21 @@ the type will reference the laravel standard migration types that are built-in, 
 ### pages
 |name|type|size|desc|
 |--|--|--|--|
+|id|id||pk|
+|name|string||name of page|
+|title|string||title to display on page|
+|slug|string||slug to reference the page, hopefully for uri|
+|timestamps|timestamps||created and updated at|
 
 ### pages modules
 |name|type|size|desc|
 |--|--|--|--|
+|id|id||pk|
+|page_id|foreignId||fk to relate with pages table|
+|name|string||name of module|
+|ui|longText||array of ui data|
+|payload|longText||content to use|
+|timestamps|timestamps||created and updated at|
 
 ## seeds
 **Work in progress**
@@ -29,6 +40,7 @@ here are very tentative ideas for what the endpoints could look like, these will
 
 |crud|type|uri|description|
 |--|--|--|--|
+
 
 ### pages modules
 here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
