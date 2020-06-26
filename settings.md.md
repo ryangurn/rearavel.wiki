@@ -51,7 +51,9 @@ here are very tentative ideas for what the endpoints could look like, these will
 |--|--|--|--|
 | _read_ | **get** |`api/settings` | read all settings that exist (possibly paginated) |
 | _read_ | **get** | `api/settings/{setting}` | read currently stored information for a specific setting |
+| _read_ | **get** | `api/settings/key/{key}` | read stored information based on key reference|
 | _read_ | **get** | `api/settings/category/{category}` | read all settings that are in a specific category (possibly paginated) |
 | _create_| **post** | `api/settings/category/{category}` | create a new setting, and store it within a specific category |
 | _update_ | **put** | `api/settings/{setting}` | update a specific settings currently stored information |
 | _delete_ | **delete** | `api/setting/{setting}` | delete a specific setting  |
+
