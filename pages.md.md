@@ -33,14 +33,12 @@ the type will reference the laravel standard migration types that are built-in, 
 **Work in progress**
 
 ## endpoints
-**Work in progress**
-
-### pages
-here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear.
-
-|crud|type|uri|description|
 these requests will not include information about associated to modules for pages.
 
+### pages
+here are very tentative ideas for what the endpoints could look like, these will be extended as the data model becomes more clear. 
+
+|crud|type|uri|description|
 |--|--|--|--|
 | _read_ | **get** | `api/pages` |  read all pages that exist (possibly paginated) |
 | _read_ | **get** | `api/pages/{id}` | read information about a specific page |
