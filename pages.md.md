@@ -12,7 +12,6 @@ the type will reference the laravel standard migration types that are built-in, 
 ### pages
 |name|type|size|desc|
 |--|--|--|--|
-** Work in progress **
 
 ## seeds
 ** Work in progress **
